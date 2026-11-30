@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.Rhistory
+.RData
+.Rproj.user/
+*.zip
+heart_failure_*.csv
+heart_failure_*.png
